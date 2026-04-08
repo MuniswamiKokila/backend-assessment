@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "C001",
+    "first_name": "Kokila",
+    "last_name": "Muniswami",
+    "email": "kokila1@test.com",
+    "phone": "9876500001",
+    "address": "Andhra Pradesh, India",
+    "date_of_birth": "1998-05-10",
+    "account_balance": 15000.50,
+    "created_at": "2024-01-01T10:00:00"
+  },
+  {
+    "customer_id": "C002",
+    "first_name": "Ravi",
+    "last_name": "Kumar",
+    "email": "ravi2@test.com",
+    "phone": "9876500002",
+    "address": "Hyderabad, India",
+    "date_of_birth": "1995-08-15",
+    "account_balance": 20000.00,
+    "created_at": "2024-01-02T11:00:00"
+  },
+  {
+    "customer_id": "C003",
+    "first_name": "Anjali",
+    "last_name": "Sharma",
+    "email": "anjali3@test.com",
+    "phone": "9876500003",
+    "address": "Delhi, India",
+    "date_of_birth": "1997-03-21",
+    "account_balance": 12000.75,
+    "created_at": "2024-01-03T12:00:00"
+  },
+  {
+    "customer_id": "C004",
+    "first_name": "Rahul",
+    "last_name": "Verma",
+    "email": "rahul4@test.com",
+    "phone": "9876500004",
+    "address": "Mumbai, India",
+    "date_of_birth": "1994-11-30",
+    "account_balance": 18000.25,
+    "created_at": "2024-01-04T13:00:00"
+  },
+  {
+    "customer_id": "C005",
+    "first_name": "Sneha",
+    "last_name": "Reddy",
+    "email": "sneha5@test.com",
+    "phone": "9876500005",
+    "address": "Chennai, India",
+    "date_of_birth": "1996-07-19",
+    "account_balance": 22000.00,
+    "created_at": "2024-01-05T14:00:00"
+  },
+  {
+    "customer_id": "C006",
+    "first_name": "Arjun",
+    "last_name": "Patel",
+    "email": "arjun6@test.com",
+    "phone": "9876500006",
+    "address": "Ahmedabad, India",
+    "date_of_birth": "1993-09-10",
+    "account_balance": 17500.00,
+    "created_at": "2024-01-06T15:00:00"
+  },
+  {
+    "customer_id": "C007",
+    "first_name": "Priya",
+    "last_name": "Singh",
+    "email": "priya7@test.com",
+    "phone": "9876500007",
+    "address": "Lucknow, India",
+    "date_of_birth": "1999-01-05",
+    "account_balance": 13000.90,
+    "created_at": "2024-01-07T16:00:00"
+  },
+  {
+    "customer_id": "C008",
+    "first_name": "Vikram",
+    "last_name": "Das",
+    "email": "vikram8@test.com",
+    "phone": "9876500008",
+    "address": "Kolkata, India",
+    "date_of_birth": "1992-06-25",
+    "account_balance": 25000.00,
+    "created_at": "2024-01-08T17:00:00"
+  },
+  {
+    "customer_id": "C009",
+    "first_name": "Neha",
+    "last_name": "Joshi",
+    "email": "neha9@test.com",
+    "phone": "9876500009",
+    "address": "Pune, India",
+    "date_of_birth": "1995-12-12",
+    "account_balance": 14000.00,
+    "created_at": "2024-01-09T18:00:00"
+  },
+  {
+    "customer_id": "C010",
+    "first_name": "Amit",
+    "last_name": "Gupta",
+    "email": "amit10@test.com",
+    "phone": "9876500010",
+    "address": "Jaipur, India",
+    "date_of_birth": "1991-04-18",
+    "account_balance": 30000.00,
+    "created_at": "2024-01-10T19:00:00"
+  },
+  {
+    "customer_id": "C011",
+    "first_name": "Pooja",
+    "last_name": "Mehta",
+    "email": "pooja11@test.com",
+    "phone": "9876500011",
+    "address": "Surat, India",
+    "date_of_birth": "1998-02-14",
+    "account_balance": 16000.00,
+    "created_at": "2024-01-11T10:30:00"
+  },
+  {
+    "customer_id": "C012",
+    "first_name": "Kiran",
+    "last_name": "Nair",
+    "email": "kiran12@test.com",
+    "phone": "9876500012",
+    "address": "Kerala, India",
+    "date_of_birth": "1993-08-08",
+    "account_balance": 21000.00,
+    "created_at": "2024-01-12T11:30:00"
+  },
+  {
+    "customer_id": "C013",
+    "first_name": "Divya",
+    "last_name": "Iyer",
+    "email": "divya13@test.com",
+    "phone": "9876500013",
+    "address": "Bangalore, India",
+    "date_of_birth": "1997-10-01",
+    "account_balance": 19000.00,
+    "created_at": "2024-01-13T12:30:00"
+  },
+  {
+    "customer_id": "C014",
+    "first_name": "Suresh",
+    "last_name": "Yadav",
+    "email": "suresh14@test.com",
+    "phone": "9876500014",
+    "address": "Patna, India",
+    "date_of_birth": "1990-05-22",
+    "account_balance": 17000.00,
+    "created_at": "2024-01-14T13:30:00"
+  },
+  {
+    "customer_id": "C015",
+    "first_name": "Lakshmi",
+    "last_name": "Devi",
+    "email": "lakshmi15@test.com",
+    "phone": "9876500015",
+    "address": "Tirupati, India",
+    "date_of_birth": "1996-09-09",
+    "account_balance": 15500.00,
+    "created_at": "2024-01-15T14:30:00"
+  },
+  {
+    "customer_id": "C016",
+    "first_name": "Manoj",
+    "last_name": "Khan",
+    "email": "manoj16@test.com",
+    "phone": "9876500016",
+    "address": "Bhopal, India",
+    "date_of_birth": "1992-11-11",
+    "account_balance": 23000.00,
+    "created_at": "2024-01-16T15:30:00"
+  },
+  {
+    "customer_id": "C017",
+    "first_name": "Swathi",
+    "last_name": "Rao",
+    "email": "swathi17@test.com",
+    "phone": "9876500017",
+    "address": "Mysore, India",
+    "date_of_birth": "1998-03-03",
+    "account_balance": 14500.00,
+    "created_at": "2024-01-17T16:30:00"
+  },
+  {
+    "customer_id": "C018",
+    "first_name": "Deepak",
+    "last_name": "Chopra",
+    "email": "deepak18@test.com",
+    "phone": "9876500018",
+    "address": "Chandigarh, India",
+    "date_of_birth": "1991-07-07",
+    "account_balance": 27500.00,
+    "created_at": "2024-01-18T17:30:00"
+  },
+  {
+    "customer_id": "C019",
+    "first_name": "Meena",
+    "last_name": "Pillai",
+    "email": "meena19@test.com",
+    "phone": "9876500019",
+    "address": "Trivandrum, India",
+    "date_of_birth": "1994-12-25",
+    "account_balance": 16500.00,
+    "created_at": "2024-01-19T18:30:00"
+  },
+  {
+    "customer_id": "C020",
+    "first_name": "Rohit",
+    "last_name": "Saxena",
+    "email": "rohit20@test.com",
+    "phone": "9876500020",
+    "address": "Noida, India",
+    "date_of_birth": "1995-06-06",
+    "account_balance": 28500.00,
+    "created_at": "2024-01-20T19:30:00"
+  }
+]
